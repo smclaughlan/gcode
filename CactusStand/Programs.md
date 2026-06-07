@@ -17,6 +17,7 @@
     - [Rectangle Neg Y](#rectangle-neg-y)
     - [Rectangle Pos Y](#rectangle-pos-y)
   - [Feet Cut](#feet-cut)
+  - [Rectangle Clearing](#rectangle-clearing)
 
 ---
 
@@ -185,3 +186,15 @@ Zero point: Center of material/cuts.
 ![Program image](./img/CactusStand/Feet.png)
 
 [Download](./gcode/CactusStand/CutFeet.gcode)
+
+---
+
+## Rectangle Clearing
+
+**Bit: 1/4".**
+
+Zero point: Center of material.
+
+![Program image](./img/CactusStand/rectangleClearingNegY.png)
+
+[Download](./gcode/CactusStand/RectangleClearingNegY.gcode)

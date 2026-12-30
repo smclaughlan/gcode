@@ -2,7 +2,8 @@
 
 - [GCode Programs](#gcode-programs)
 - [Wagon Program](#wagon-program)
-  - [Traced Wagon Text Program](#traced-wagon-text-program)
+  - [Traced Wagon Text Neg Y Program](#traced-wagon-text-neg-y-program)
+  - [Traced Wagon Text Pos Y Program](#traced-wagon-text-pos-y-program)
 - [Cactus Stand Programs](#cactus-stand-programs)
   - [Design and Channel Cuts](#design-and-channel-cuts)
     - [Short Design and Channel Cut Chain](#short-design-and-channel-cut-chain)
@@ -26,13 +27,25 @@
 
 # Wagon Program
 
-## Traced Wagon Text Program
+## Traced Wagon Text Neg Y Program
+
+Zero point at the bottom right of the X in REX.
 
 Cuts at 0.1" depth.
 
-![Program image](./img/WagonText/wagonTextProgramScreenshot.png)
+![Program image](./img/WagonText/wagontextNegYScreenshot.png)
 
-[Download](./gcode/WagonText/wagontext.gcode)
+[Download](./gcode/WagonText/wagontextNegY.gcode)
+
+## Traced Wagon Text Pos Y Program
+
+Zero point at the bottom right of the X in REX.
+
+Cuts at 0.1" depth.
+
+![Program image](./img/WagonText/wagontextPosYScreenshot.png)
+
+[Download](./gcode/WagonText/wagontextPosY.gcode)
 
 # Cactus Stand Programs
 
